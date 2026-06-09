@@ -72,49 +72,41 @@ export const projects = [
   },
 ];
 
-// Full archive, any order — the page shows the 5 most recent by `published`.
 export const writing = [
   {
     title: "(Almost) Everything you need to know about coin selection in Bitcoin Core",
     url: "https://medium.com/@nassersaazi/almost-everything-you-need-to-know-about-coin-selection-in-bitcoin-core-75b3814b90b3",
     date: "Feb 2023",
-    published: "2023-02-04",
   },
   {
     title: "How BIP324 improves Bitcoin's privacy",
     url: "https://medium.com/@nassersaazi/how-bip324-improves-bitcoins-privacy-ea78399c1d6f",
     date: "Feb 2023",
-    published: "2023-02-16",
   },
   {
     title: "Transaction malleability in Bitcoin: what it is and why it matters",
     url: "https://medium.com/@nassersaazi/transaction-malleability-in-bitcoin-what-it-is-and-why-it-matters-f1b9b2622c6d",
     date: "Mar 2023",
-    published: "2023-03-06",
   },
   {
     title: "5 Python Libraries for Lazy Data Scientists",
     url: "https://www.linkedin.com/pulse/5-python-libraries-lazy-data-scientists-nasser-ssessaazi-rxbve",
     date: "Nov 2023",
-    published: "2023-11-17",
   },
   {
     title: "Quantum Computing: When Bits Become Quantum Bits",
     url: "https://medium.com/@nassersaazi/quantum-computing-when-bits-become-quantum-bits-e4de06d7c08f",
     date: "Jun 2024",
-    published: "2024-06-13",
   },
   {
     title: "Why Law Firms in Uganda need to set up business profiles on Google",
     url: "https://www.linkedin.com/pulse/why-law-firms-uganda-need-set-up-business-profiles-google-ssessaazi-ghylf",
     date: "Jun 2024",
-    published: "2024-06-28",
   },
   {
     title: "From Disaster to Dominance: How Git Transformed The Way You Write Code",
     url: "https://medium.com/@nassersaazi/from-disaster-to-dominance-how-git-transformed-the-way-you-write-code-8efad6f3666c",
     date: "Apr 2025",
-    published: "2025-04-14",
   },
 ];
 
