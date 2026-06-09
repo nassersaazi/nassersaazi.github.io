@@ -1,0 +1,43 @@
+---
+// Terminal window chrome: traffic-light dots, title bar, theme toggle.
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<div class="terminal">
+  <div class="titlebar">
+    <span class="dot red"></span>
+    <span class="dot yellow"></span>
+    <span class="dot green"></span>
+    <span class="title">{title}</span>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme">☾</button>
+  </div>
+  <div class="terminal-body">
+    <slot />
+  </div>
+</div>
+
+<script>
+  const root = document.documentElement;
+  const button = document.querySelector<HTMLButtonElement>(".theme-toggle")!;
+
+  const render = () => {
+    button.textContent = root.dataset.theme === "light" ? "☀" : "☾";
+  };
+
+  button.addEventListener("click", () => {
+    const next = root.dataset.theme === "light" ? "dark" : "light";
+    if (next === "light") {
+      root.dataset.theme = "light";
+    } else {
+      delete root.dataset.theme;
+    }
+    localStorage.setItem("theme", next);
+    render();
+  });
+
+  render();
+</script>

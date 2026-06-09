@@ -1,0 +1,118 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Terminal from "../components/Terminal.astro";
+import Prompt from "../components/Prompt.astro";
+import {
+  identity,
+  experience,
+  projects,
+  writing,
+  skills,
+  contact,
+} from "../data/site";
+---
+
+<Layout description={`${identity.name} — ${identity.title} in ${identity.location}. ${identity.bio}`}>
+  <Terminal title="nasser@portfolio">
+    <section class="hero" aria-label="About">
+      <Prompt command="whoami" />
+      <h1>{identity.name}</h1>
+      <p class="role">{identity.title} · {identity.location}</p>
+      <p class="bio">{identity.bio}</p>
+      <p class="education">{identity.education}</p>
+    </section>
+
+    <section aria-label="Experience">
+      <Prompt command="cat experience.md" />
+      {
+        experience.map((job) => (
+          <article class="job">
+            <div class="job-header">
+              <span class="role">{job.role}</span>
+              {job.period && <span class="period">{job.period}</span>}
+            </div>
+            <p class="company">
+              {job.company} · {job.location}
+            </p>
+            <ul>
+              {job.points.map((point) => (
+                <li>{point}</li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </section>
+
+    <section aria-label="Projects">
+      <Prompt command="ls projects/" />
+      <div class="project-grid">
+        {
+          projects.map((project) => (
+            <a class="project" href={project.url} target="_blank" rel="noopener noreferrer">
+              <span class="lang">{project.lang}</span>
+              <span class="name">{project.name}</span>
+              <p>{project.description}</p>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section aria-label="Writing">
+      <Prompt command="cat writing.md" />
+      {
+        writing.map((post) => (
+          <div class="post">
+            <a href={post.url} target="_blank" rel="noopener noreferrer">
+              {post.title}
+            </a>
+            <span class="date">{post.date}</span>
+          </div>
+        ))
+      }
+    </section>
+
+    <section aria-label="Skills">
+      <Prompt command="printenv skills" />
+      <p class="skills-row">
+        <span class="key">LANGUAGES=</span>
+        <span class="val">{skills.languages.join(", ")}</span>
+      </p>
+      <p class="skills-row">
+        <span class="key">TECHNOLOGIES=</span>
+        <span class="val">{skills.technologies.join(", ")}</span>
+      </p>
+      <p class="skills-row">
+        <span class="key">SPOKEN=</span>
+        <span class="val">{skills.spoken.join(", ")}</span>
+      </p>
+    </section>
+
+    <section aria-label="Contact">
+      <Prompt command="contact --list" />
+      <ul class="contact-list">
+        {
+          contact.map((entry) => (
+            <li>
+              <span class="label">{entry.label}</span>
+              <a
+                href={entry.url}
+                {...(entry.url.startsWith("http")
+                  ? { target: "_blank", rel: "noopener noreferrer" }
+                  : {})}
+              >
+                {entry.value}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <p class="cursor-line" aria-hidden="true">
+      <span class="prompt" style="margin:0"><span class="chevron">❯</span></span>
+      <span class="cursor"></span>
+    </p>
+  </Terminal>
+</Layout>

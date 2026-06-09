@@ -1,0 +1,30 @@
+---
+import "../styles/global.css";
+import { identity } from "../data/site";
+
+interface Props {
+  description: string;
+}
+
+const { description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="dark light" />
+    <title>{identity.name} · {identity.title}</title>
+    <script is:inline>
+      // Apply saved theme before first paint to avoid a flash. Default: dark.
+      if (localStorage.getItem("theme") === "light") {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,13 @@
+---
+// Shell-prompt section header: ❯ command
+interface Props {
+  command: string;
+}
+
+const { command } = Astro.props;
+---
+
+<span class="prompt" aria-hidden="true">
+  <span class="chevron">❯</span>
+  <span class="cmd">{command}</span>
+</span>
