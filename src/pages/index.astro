@@ -10,6 +10,11 @@ import {
   skills,
   contact,
 } from "../data/site";
+
+// 5 most recent articles across all sources, newest first
+const recentWriting = [...writing]
+  .sort((a, b) => b.published.localeCompare(a.published))
+  .slice(0, 5);
 ---
 
 <Layout description={`${identity.name} — ${identity.title} in ${identity.location}. ${identity.bio}`}>
@@ -62,7 +67,7 @@ import {
     <section aria-label="Writing">
       <Prompt command="cat writing.md" />
       {
-        writing.map((post) => (
+        recentWriting.map((post) => (
           <div class="post">
             <a href={post.url} target="_blank" rel="noopener noreferrer">
               {post.title}
