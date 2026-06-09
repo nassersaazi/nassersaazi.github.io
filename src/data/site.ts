@@ -2,7 +2,7 @@ export const identity = {
   name: "Nasser Ssessaazi",
   title: "Software Engineer",
   location: "Duisburg, Germany",
-  bio: "I build reliable infrastructure and open-source tools — from network monitoring across East and Southern Africa to Bitcoin protocol tooling.",
+  bio: "I build reliable infrastructure and open-source tools — from network monitoring across East and Southern Africa to peer-to-peer protocol tooling.",
   education:
     "MSc Computer Engineering · Universität Duisburg-Essen · Oct 2024 – present",
 };
@@ -24,7 +24,7 @@ export const experience = [
     period: "",
     location: "Remote",
     points: [
-      "Open-source Bitcoin development — protocol tooling and developer education",
+      "Open-source development — protocol tooling and developer education",
     ],
   },
   {
@@ -54,14 +54,14 @@ export const projects = [
     url: "https://github.com/nassersaazi/pickhardtpayments",
     lang: "Python",
     description:
-      "Python package implementing Pickhardt Payments for reliable Lightning Network payment delivery",
+      "Python package implementing Pickhardt Payments for optimally reliable payment delivery over payment-channel networks",
   },
   {
     name: "peer-observer",
     url: "https://github.com/nassersaazi/peer-observer",
     lang: "Rust",
     description:
-      "Tooling to monitor P2P anomalies and attacks using instrumented Bitcoin Core nodes",
+      "Tooling to monitor peer-to-peer network anomalies and attacks using instrumented nodes",
   },
   {
     name: "ml_models",
@@ -89,8 +89,18 @@ export const writing = [
     date: "Mar 2023",
   },
   {
+    title: "5 Python Libraries for Lazy Data Scientists",
+    url: "https://www.linkedin.com/pulse/5-python-libraries-lazy-data-scientists-nasser-ssessaazi-rxbve",
+    date: "Nov 2023",
+  },
+  {
     title: "Quantum Computing: When Bits Become Quantum Bits",
     url: "https://medium.com/@nassersaazi/quantum-computing-when-bits-become-quantum-bits-e4de06d7c08f",
+    date: "Jun 2024",
+  },
+  {
+    title: "Why Law Firms in Uganda need to set up business profiles on Google",
+    url: "https://www.linkedin.com/pulse/why-law-firms-uganda-need-set-up-business-profiles-google-ssessaazi-ghylf",
     date: "Jun 2024",
   },
   {
