@@ -72,31 +72,37 @@ export const projects = [
   },
 ];
 
+// Newest first — rendered in this order.
 export const writing = [
   {
-    title: "(Almost) Everything you need to know about coin selection in Bitcoin Core",
-    url: "https://medium.com/@nassersaazi/almost-everything-you-need-to-know-about-coin-selection-in-bitcoin-core-75b3814b90b3",
-    date: "Feb 2023",
+    title: "Aufgeräumte Git-Branches: Ein Einzeiler aus den geleakten Entwicklerdokumenten der CIA",
+    url: "https://www.linkedin.com/pulse/aufger%C3%A4umte-git-branches-ein-einzeiler-aus-den-der-cia-ssessaazi-2nqge/",
+    date: "Feb 2026",
   },
   {
-    title: "How BIP324 improves Bitcoin's privacy",
-    url: "https://medium.com/@nassersaazi/how-bip324-improves-bitcoins-privacy-ea78399c1d6f",
-    date: "Feb 2023",
+    title: "Der verborgene Preis der Geschwindigkeit: Warum Sicherheit zunächst leise scheitert",
+    url: "https://www.linkedin.com/pulse/der-verborgene-preis-geschwindigkeit-warum-sicherheit-ssessaazi-l6cwf/",
+    date: "Oct 2025",
   },
   {
-    title: "Transaction malleability in Bitcoin: what it is and why it matters",
-    url: "https://medium.com/@nassersaazi/transaction-malleability-in-bitcoin-what-it-is-and-why-it-matters-f1b9b2622c6d",
-    date: "Mar 2023",
+    title: "SSL, TLS, HTTPS erklärt",
+    url: "https://www.linkedin.com/pulse/ssl-tls-https-erkl%C3%A4rt-nasser-ssessaazi-gu98f/",
+    date: "Sep 2025",
   },
   {
-    title: "5 Python Libraries for Lazy Data Scientists",
-    url: "https://www.linkedin.com/pulse/5-python-libraries-lazy-data-scientists-nasser-ssessaazi-rxbve",
-    date: "Nov 2023",
+    title: "Was ist eine Data Pipeline?",
+    url: "https://www.linkedin.com/pulse/ist-eine-data-pipeline-nasser-ssessaazi-pxe3f/",
+    date: "Sep 2025",
   },
   {
-    title: "Quantum Computing: When Bits Become Quantum Bits",
-    url: "https://medium.com/@nassersaazi/quantum-computing-when-bits-become-quantum-bits-e4de06d7c08f",
-    date: "Jun 2024",
+    title: "MQTT: The Lightweight Backbone of the Internet of Things",
+    url: "https://www.linkedin.com/pulse/mqtt-lightweight-backbone-internet-things-nasser-ssessaazi-4zmrf/",
+    date: "Jun 2025",
+  },
+  {
+    title: "From Disaster to Dominance: How Git Transformed The Way You Write Code",
+    url: "https://medium.com/@nassersaazi/from-disaster-to-dominance-how-git-transformed-the-way-you-write-code-8efad6f3666c",
+    date: "Apr 2025",
   },
   {
     title: "Why Law Firms in Uganda need to set up business profiles on Google",
@@ -104,9 +110,29 @@ export const writing = [
     date: "Jun 2024",
   },
   {
-    title: "From Disaster to Dominance: How Git Transformed The Way You Write Code",
-    url: "https://medium.com/@nassersaazi/from-disaster-to-dominance-how-git-transformed-the-way-you-write-code-8efad6f3666c",
-    date: "Apr 2025",
+    title: "Quantum Computing: When Bits Become Quantum Bits",
+    url: "https://medium.com/@nassersaazi/quantum-computing-when-bits-become-quantum-bits-e4de06d7c08f",
+    date: "Jun 2024",
+  },
+  {
+    title: "5 Python Libraries for Lazy Data Scientists",
+    url: "https://www.linkedin.com/pulse/5-python-libraries-lazy-data-scientists-nasser-ssessaazi-rxbve",
+    date: "Nov 2023",
+  },
+  {
+    title: "Transaction malleability in Bitcoin: what it is and why it matters",
+    url: "https://medium.com/@nassersaazi/transaction-malleability-in-bitcoin-what-it-is-and-why-it-matters-f1b9b2622c6d",
+    date: "Mar 2023",
+  },
+  {
+    title: "How BIP324 improves Bitcoin's privacy",
+    url: "https://medium.com/@nassersaazi/how-bip324-improves-bitcoins-privacy-ea78399c1d6f",
+    date: "Feb 2023",
+  },
+  {
+    title: "(Almost) Everything you need to know about coin selection in Bitcoin Core",
+    url: "https://medium.com/@nassersaazi/almost-everything-you-need-to-know-about-coin-selection-in-bitcoin-core-75b3814b90b3",
+    date: "Feb 2023",
   },
 ];
 
